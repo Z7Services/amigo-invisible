@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080d19">
+  <title>Tu resultado // Secret Santa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="reveal-body">
+  <div class="noise"></div>
+  <header class="topbar wrap"><a class="brand" href="/"><span class="brand-mark">S<span>★</span></span><span>SECRET<span class="brand-muted">/SANTA</span><small>DAW EDITION · 2026</small></span></a><nav class="top-nav"><span class="nav-admin"><span class="status-dot"></span> PRIVATE SESSION</span></nav></header>
+  <main class="wrap reveal-main">
+    <div class="reveal-shell panel">
+      <div class="panel-topline"><span class="panel-index">PRIVATE RESULT / DECRYPTED</span><span class="lock-indicator">▣ ONLY YOU</span></div>
+      <div id="loading-state" class="reveal-state"><div class="loader-orbit"><span></span></div><div class="eyebrow"><span class="eyebrow-line"></span> VALIDATING ACCESS CODE</div><h1>Consultando<br><span class="gradient-text">tu resultado...</span></h1><p class="panel-description">El sistema está comprobando tu clave privada.</p></div>
+      <div id="error-state" class="reveal-state" hidden><div class="big-state-icon error-icon">!</div><div class="eyebrow"><span class="eyebrow-line"></span> ACCESS DENIED</div><h1>No se pudo<br><span class="gradient-text">abrir el regalo.</span></h1><p class="panel-description" id="reveal-error">Comprueba tu código e inténtalo de nuevo.</p><a class="button button-secondary" href="/">Volver al inicio <span>↗</span></a></div>
+      <div id="success-state" class="reveal-state" hidden>
+        <div class="success-confetti" aria-hidden="true"><i>✳</i><i>✦</i><i>✧</i><i>✳</i><i>✦</i></div>
+        <div class="big-state-icon success-icon">✓</div><div class="eyebrow"><span class="eyebrow-line"></span> ACCESS GRANTED / RESULT FOUND</div>
+        <h1>Tu amigo<br><span class="gradient-text">invisible es...</span></h1>
+        <p class="assigned-name" id="assigned-name">—</p>
+        <div class="result-meta"><div><span>PARTICIPANTE</span><b id="participant-name">—</b></div><div><span>EVENTO</span><b id="event-title-result">—</b></div><div><span>PRESUPUESTO</span><b id="budget-result">—</b></div><div><span>FECHA DE ENTREGA</span><b id="date-result">Por confirmar</b></div></div>
+        <div class="secret-reminder"><span>◈</span><p><strong>Shhh... es un secreto.</strong> No enseñes esta pantalla ni compartas tu código. ¡Que no se rompa la magia!</p></div>
+        <a class="button button-secondary" href="/">Volver al inicio <span>↗</span></a>
+      </div>
+    </div>
+    <p class="reveal-footnote"><span class="status-dot"></span> CONEXIÓN SEGURA · TU RESULTADO NO SE PUBLICA EN NINGÚN LISTADO</p>
+  </main>
+  <footer class="footer wrap"><span>© 2026 SECRET/SANTA · DAW CLASS PROJECT</span><span>ONE CODE. ONE SECRET.</span><span class="footer-version">BUILD 1.0.26</span></footer>
+  <script src="/js/reveal.js"></script>
+</body>
+</html>
