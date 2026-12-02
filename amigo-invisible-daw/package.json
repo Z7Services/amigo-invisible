@@ -1,0 +1,20 @@
+{
+  "name": "amigo-invisible-daw",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Amigo invisible para clase DAW con PostgreSQL, acceso privado por código y tarjetas PDF con QR.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pdfkit": "^0.21.0",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4",
+    "dotenv": "^18.0.10"
+  }
+}

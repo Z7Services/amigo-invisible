@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d19">
+  <meta name="description" content="Sorteo de amigo invisible privado para tu clase de DAW.">
+  <title>Secret Santa // DAW</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="/" aria-label="Inicio">
+      <span class="brand-mark">S<span>★</span></span>
+      <span>SECRET<span class="brand-muted">/SANTA</span><small>DAW EDITION · 2026</small></span>
+    </a>
+    <nav class="top-nav">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a class="nav-admin" href="/admin.html"><span class="status-dot"></span> Panel admin <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> SISTEMA DE INTERCAMBIO · V 1.0.26</div>
+        <h1>Un regalo.<br><span class="gradient-text">Cero spoilers.</span></h1>
+        <p class="hero-description">El amigo invisible de clase, con un algoritmo que reparte los nombres y mantiene cada resultado en privado.</p>
+        <div class="hero-tags">
+          <span><i class="tiny-check">✓</i> Sorteo aleatorio</span>
+          <span><i class="tiny-check">✓</i> Acceso con código</span>
+          <span><i class="tiny-check">✓</i> Diseño responsive</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="visual-cross cross-one">+</div><div class="visual-cross cross-two">+</div>
+        <div class="gift-core"><div class="gift-glow"></div><div class="gift-box"><div class="gift-ribbon-v"></div><div class="gift-ribbon-h"></div><div class="gift-bow">∞</div></div></div>
+        <div class="float-chip chip-top"><span class="chip-pulse"></span> ENCRYPTED DRAW</div>
+        <div class="float-chip chip-bottom"><span class="chip-icon">⌘</span> PRIVATE ACCESS <b>10/10</b></div>
+        <div class="code-fragment">0101&nbsp; 1100<br>1010&nbsp; 0011<br>0110&nbsp; 1001</div>
+      </div>
+    </section>
+
+    <section class="access-grid" aria-label="Acceso al sorteo">
+      <article class="panel participant-panel">
+        <div class="panel-topline"><span class="panel-index">01 / PARTICIPANTE</span><span class="panel-symbol">↳</span></div>
+        <div class="panel-heading-row"><div><div class="icon-square icon-cyan">⌁</div><h2>Descubre tu persona</h2></div><span class="lock-indicator">▣ PRIVATE</span></div>
+        <p class="panel-description">Introduce tu código personal para descubrir a quién tienes que regalar. Tu resultado solo aparecerá aquí.</p>
+        <form id="access-form" class="access-form">
+          <label for="access-code">TU CÓDIGO DE ACCESO</label>
+          <div class="input-with-icon"><span class="input-prefix">&gt;_</span><input id="access-code" name="code" type="text" placeholder="Ej. A7K9M2X4PQ" maxlength="10" minlength="10" autocomplete="one-time-code" required><span class="input-counter">10 CHARS</span></div>
+          <button class="button button-primary" type="submit">Desbloquear mi resultado <span>→</span></button>
+          <p class="form-hint"><span>ⓘ</span> El código te lo facilitará el organizador del sorteo.</p>
+          <p class="form-error" id="access-error" role="alert" hidden></p>
+        </form>
+      </article>
+
+      <article class="panel organizer-panel">
+        <div class="panel-topline"><span class="panel-index">02 / ORGANIZADOR</span><span class="panel-symbol">↗</span></div>
+        <div class="panel-heading-row"><div><div class="icon-square icon-violet">⌘</div><h2>Gestiona el sorteo</h2></div><span class="admin-indicator">ADMIN TOOLS</span></div>
+        <p class="panel-description">Configura el evento, añade a tus compañeros y genera los códigos privados para repartirlos.</p>
+        <div class="admin-feature-list">
+          <div><span class="feature-check">✓</span> Añadir participantes en segundos</div>
+          <div><span class="feature-check">✓</span> Generar asignaciones automáticas</div>
+          <div><span class="feature-check">✓</span> Crear tarjetas individuales</div>
+        </div>
+        <a class="button button-secondary" href="/admin.html">Abrir panel de administración <span>↗</span></a>
+        <p class="form-hint"><span>⌑</span> El panel no muestra quién le ha tocado a cada uno.</p>
+      </article>
+    </section>
+
+    <section class="how-section" id="como-funciona">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> WORKFLOW</div><h2>Así funciona el <span class="gradient-text">proceso.</span></h2></div><p>Un flujo sencillo, tres pasos y ningún spoiler por el camino.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-number">01</span><div class="step-icon">{ }</div><h3>Se configura</h3><p>El organizador introduce los nombres, el presupuesto y la fecha de entrega.</p><span class="step-code">INPUT_DATA()</span></article>
+        <article class="step-card"><span class="step-number">02</span><div class="step-icon">⤨</div><h3>Se ejecuta</h3><p>El servidor mezcla los participantes y evita que alguien se asigne a sí mismo.</p><span class="step-code">RUN_SHUFFLE()</span></article>
+        <article class="step-card"><span class="step-number">03</span><div class="step-icon">♧</div><h3>Se revela</h3><p>Cada alumno entra con su código y consulta únicamente su propio resultado.</p><span class="step-code">UNLOCK_SECRET()</span></article>
+      </div>
+    </section>
+
+    <section class="privacy-strip"><div class="privacy-icon">◈</div><div><strong>Privacidad por diseño</strong><p>No existe una pantalla pública con todos los emparejamientos. Cada código consulta un único resultado.</p></div><span class="privacy-status"><i></i> SYSTEM READY</span></section>
+  </main>
+
+  <footer class="footer wrap"><span>© 2026 SECRET/SANTA · DAW CLASS PROJECT</span><span>MADE WITH <b>♥</b> &lt;/&gt;</span><span class="footer-version">BUILD 1.0.26</span></footer>
+  <script src="/js/home.js"></script>
+</body>
+</html>
